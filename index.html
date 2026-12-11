@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f6f9f5">
+  <meta name="description" content="Адреса, контакты, сотрудники и подразделения ВТМБ в Ясном и соседних населённых пунктах.">
+  <title>Ясный рядом — медицинский справочник</title>
+  <link rel="icon" href="./brand-icon.png" type="image/png">
+  <link rel="apple-touch-icon" href="./brand-icon.png">
+  <link rel="preload" href="./golos-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./data.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-mark" viewBox="0 0 24 24"><path d="M19 10.2c0 4.5-7 10.4-7 10.4S5 14.7 5 10.2a7 7 0 1 1 14 0Z"/><path d="M9.3 10h5.4M12 7.3v5.4"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M19 10.2c0 4.5-7 10.4-7 10.4S5 14.7 5 10.2a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.3"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 19v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2m1-14a3 3 0 0 1 0 6m5 8v-2a4 4 0 0 0-3-3.9"/></symbol>
+    <symbol id="i-person" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3"/><path d="M5 20v-1a5 5 0 0 1 5-5h4a5 5 0 0 1 5 5v1"/></symbol>
+    <symbol id="i-building" viewBox="0 0 24 24"><path d="M3 21h18M5 21V5a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v16m-9 0v-4h4v4M9 10h6m-3-3v6"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="m14.7 15.7 1.1-1.1a2 2 0 0 1 2.4-.3l2.2 1.3a1.8 1.8 0 0 1 .8 2.1l-.5 1.5a2.1 2.1 0 0 1-2.2 1.4A17.2 17.2 0 0 1 3.4 5.5a2.1 2.1 0 0 1 1.4-2.2l1.5-.5a1.8 1.8 0 0 1 2.1.8l1.3 2.2a2 2 0 0 1-.3 2.4L8.3 9.3a11 11 0 0 0 6.4 6.4Z"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.3"/><path d="m15.4 15.4 4 4"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3.5" y="5.5" width="17" height="15" rx="2"/><path d="M7.5 3.5v4m9-4v4M4 10.5h16M8 15h2m4 0h2"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.7V12l3.1 2"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5m0-8h.01"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 4h13a2 2 0 0 1 2 2v14H7a3 3 0 0 1 0-6h12M4 4v13m4-8h7"/></symbol>
+    <symbol id="i-map" viewBox="0 0 24 24"><path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3V6zm6-3v15m6-12v15"/></symbol>
+    <symbol id="i-cross" viewBox="0 0 24 24"><path d="M9 4h6v5h5v6h-5v5H9v-5H4V9h5Z"/></symbol>
+    <symbol id="i-hearing" viewBox="0 0 24 24"><path d="M6 12a6 6 0 1 1 12 0c0 3-2.1 3.2-3.1 5-.6 1.1-.7 3.5-3.4 3.5a3 3 0 0 1-3-3M11.5 9.5a2.5 2.5 0 0 1 3.5 2.3c0 1.4-1.6 2-1.6 3.2m-5.9-9A2 2 0 0 0 4 7.5v6a1.5 1.5 0 0 0 3 0v-3"/></symbol>
+    <symbol id="i-stethoscope" viewBox="0 0 24 24"><path d="M5 4H4v5a4 4 0 0 0 8 0V4h-1M8 13v3.5a4 4 0 0 0 8 0v-2"/><circle cx="17.5" cy="12.5" r="2"/><path d="M5 3v2m6-2v2"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.5 9a4.2 4.2 0 0 0-8.5-.1A4.2 4.2 0 0 0 3.5 9c0 4.2 8.5 10 8.5 10s8.5-5.8 8.5-10Z"/><path d="M6 12h3l1.5-2 2 4 1.5-2h3"/></symbol>
+  </svg>
+
+  <a class="skip" href="#catalog">К справочнику</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="#top" aria-label="Ясный рядом, на главную">
+        <img class="brand-mark" src="./brand-mark.webp" width="47" height="47" alt="">
+        <span>Ясный<span class="brand-light"> рядом</span><small>МЕДИЦИНСКИЙ СПРАВОЧНИК</small></span>
+      </a>
+      <nav class="top-nav" aria-label="Навигация по справочнику">
+        <a href="#catalog" data-nav="people">Сотрудники</a>
+        <a href="#catalog" data-nav="places">Подразделения</a>
+        <a href="#catalog" data-nav="contacts">Контакты</a>
+      </nav>
+      <button class="outline book-action" type="button" data-book><svg class="icon"><use href="#i-calendar"/></svg><span>Как записаться</span></button>
+    </div>
+  </header>
+
+  <main class="wrap" id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-photo" aria-hidden="true"><img src="./clinic-large.webp" srcset="./clinic-small.webp 740w, ./clinic-large.webp 1440w" sizes="(max-width: 720px) 100vw, 64vw" alt="" decoding="async" fetchpriority="high"><span class="photo-credit">Сгенерированная иллюстрация</span></div>
+      <div class="med-decoration" aria-hidden="true"><span class="med-cross"><svg class="icon"><use href="#i-cross"/></svg></span><span class="med-heart"><svg class="icon"><use href="#i-heart"/></svg></span><span class="med-spark">+</span></div>
+      <div class="hero-copy">
+        <p class="hero-eyebrow"><svg class="icon"><use href="#i-pin"/></svg> Оренбургская область</p>
+        <h1 id="hero-title">Нужная помощь <span>ближе.</span></h1>
+        <p class="hero-lead">Специалисты, адреса и телефоны больницы — в Ясном, посёлках и сёлах.</p>
+      </div>
+      <form class="finder" id="finder" role="search" aria-label="Поиск по справочнику">
+        <label class="field field-place"><span>Населённый пункт</span><span class="field-box"><svg class="icon"><use href="#i-pin"/></svg><select id="place" aria-label="Населённый пункт"><option value="all">Все населённые пункты</option></select><svg class="icon drop"><use href="#i-chevron"/></svg></span></label>
+        <label class="field field-query"><span>Кого или что ищете?</span><span class="field-box"><svg class="icon"><use href="#i-search"/></svg><input id="query" type="search" placeholder="Например, педиатр" maxlength="100" autocomplete="off" enterkeyhint="search"><button id="clear-query" class="clear-query" type="button" hidden aria-label="Очистить поиск"><svg class="icon"><use href="#i-close"/></svg></button></span></label>
+        <button class="find-button" type="submit"><svg class="icon"><use href="#i-search"/></svg> Найти</button>
+      </form>
+      <div class="quick" id="quick" aria-label="Быстрый выбор населённого пункта"><span>Часто ищут:</span><button type="button" data-place="yasny">Ясный</button><button type="button" data-place="dombar">Домбаровский</button><button type="button" data-place="svetly">Светлый</button></div>
+    </section>
+
+    <section id="catalog" class="catalog" aria-labelledby="catalog-title">
+      <div class="section-top">
+        <div><p class="kicker">ВАШ СПРАВОЧНИК</p><h2 id="catalog-title" tabindex="-1">Найти рядом</h2></div>
+        <div class="snapshot"><svg class="icon"><use href="#i-info"/></svg><span>Данные ВТМБ <span class="snapshot-date" id="snapshot-date"></span></span></div>
+      </div>
+      <div class="tabs" role="tablist" aria-label="Разделы справочника">
+        <button type="button" role="tab" id="tab-people" data-tab="people" aria-selected="true" aria-controls="result-panel"><svg class="icon" aria-hidden="true"><use href="#i-users"/></svg><span>Сотрудники</span><small data-count="people" aria-hidden="true"></small></button>
+        <button type="button" role="tab" id="tab-places" data-tab="places" aria-label="Подразделения" aria-selected="false" aria-controls="result-panel" tabindex="-1"><svg class="icon" aria-hidden="true"><use href="#i-building"/></svg><span class="tab-full">Подразделения</span><span class="tab-short" aria-hidden="true">Отделения</span><small data-count="places" aria-hidden="true"></small></button>
+        <button type="button" role="tab" id="tab-contacts" data-tab="contacts" aria-selected="false" aria-controls="result-panel" tabindex="-1"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg><span>Контакты</span><small data-count="contacts" aria-hidden="true"></small></button>
+      </div>
+      <div id="result-panel" role="tabpanel" aria-labelledby="tab-people">
+        <div class="results-toolbar"><p id="status" role="status" aria-live="polite"></p><label class="filter" id="doctor-filter"><input type="checkbox" id="doctors"> Только врачи</label></div>
+        <div class="specialties" id="specialties" aria-label="Быстрый поиск по специальности">
+          <button type="button" data-specialty="ЛОР" aria-pressed="false"><span class="specialty-icon peach"><svg class="icon" aria-hidden="true"><use href="#i-hearing"/></svg></span>ЛОР</button>
+          <button type="button" data-specialty="Терапевт" aria-pressed="false"><span class="specialty-icon mint"><svg class="icon" aria-hidden="true"><use href="#i-stethoscope"/></svg></span>Терапевт</button>
+          <button type="button" data-specialty="Педиатр" aria-pressed="false"><span class="specialty-icon yellow"><svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg></span>Педиатр</button>
+        </div>
+        <div id="grid" class="grid"></div>
+        <div class="pager" id="pager" hidden><button type="button" class="outline" id="more">Показать ещё</button></div>
+        <noscript><p>Для фильтров требуется JavaScript. <a href="https://vtmb.orb.ru/about/contacts/">Официальные контакты ВТМБ</a>.</p></noscript>
+      </div>
+    </section>
+
+    <aside class="booking-band" aria-label="Запись на приём">
+      <span class="band-icon"><svg class="icon"><use href="#i-calendar"/></svg></span>
+      <div><h2>Хотите записаться на приём?</h2><p>Свободные талоны проверяйте в официальной электронной регистратуре.</p></div>
+      <button type="button" class="outline" data-book>Как записаться</button>
+    </aside>
+  </main>
+
+  <footer class="footer"><div class="wrap footer-inner">
+    <div><strong>Ясный рядом</strong><p>Независимый справочник. Не является сайтом больницы и не осуществляет запись. Изображение в обложке условное.</p></div>
+    <a href="https://vtmb.orb.ru/" target="_blank" rel="noopener">Официальный сайт ВТМБ</a>
+    <button type="button" class="text-action" id="archive">Архив выездов</button>
+  </div></footer>
+
+  <nav class="mobile-nav" aria-label="Быстрый переход">
+    <a href="#catalog" data-nav="people" aria-current="page"><svg class="icon"><use href="#i-users"/></svg>Люди</a>
+    <a href="#catalog" data-nav="places"><svg class="icon"><use href="#i-building"/></svg>Места</a>
+    <a href="#catalog" data-nav="contacts"><svg class="icon"><use href="#i-phone"/></svg>Контакты</a>
+  </nav>
+
+  <dialog id="modal" aria-labelledby="modal-title"><div class="dialog-inner"><button type="button" id="close" class="dialog-close" aria-label="Закрыть"><svg class="icon"><use href="#i-close"/></svg></button><div id="modal-body"></div></div></dialog>
+</body>
+</html>
